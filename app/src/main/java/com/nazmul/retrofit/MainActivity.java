@@ -139,18 +139,16 @@ public class MainActivity extends AppCompatActivity{
     //menu item selection
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
-
-        switch (item.getItemId()) {
-            case R.id.add:
-                startActivity(new Intent(this, EditorActivity.class));
-                return true;
-
-            case R.id.logout:
-                startActivity(new Intent(this, LoginActivity.class));
-                finish();
-                return true;
-            default:
-                return super.onOptionsItemSelected(item);
+        int id = item.getItemId();
+        if (id == R.id.add) {
+            startActivity(new Intent(this, EditorActivity.class));
+            return true;
+        } else if (id == R.id.logout) {
+            startActivity(new Intent(this, LoginActivity.class));
+            finish();
+            return true;
+        } else {
+            return super.onOptionsItemSelected(item);
         }
     }
     //when activity is resumed this method is called

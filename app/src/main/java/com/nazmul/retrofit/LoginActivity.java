@@ -28,8 +28,6 @@ public class LoginActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
-
-
      signup = findViewById(R.id.btn_signup);
      login = findViewById(R.id.btn_login);
      etxtCell= findViewById(R.id.etxt_cell);
@@ -59,7 +57,6 @@ public class LoginActivity extends AppCompatActivity {
              else if (password.isEmpty()){
                  etxtPassword.setError("password can't be Empty!");
                  etxtPassword.requestFocus();
-
              }
              else {
                  login(cell,password);
